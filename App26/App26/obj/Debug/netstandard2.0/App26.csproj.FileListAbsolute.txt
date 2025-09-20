@@ -1,0 +1,15 @@
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\App26.csproj.AssemblyReference.cache
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\App26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\App26.AssemblyInfoInputs.cache
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\App26.AssemblyInfo.cs
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\App26.csproj.CoreCompileInputs.cache
+C:\Users\josem\source\repos\App26\App26\App26\bin\Debug\netstandard2.0\App26.deps.json
+C:\Users\josem\source\repos\App26\App26\App26\bin\Debug\netstandard2.0\App26.dll
+C:\Users\josem\source\repos\App26\App26\App26\bin\Debug\netstandard2.0\ref\App26.dll
+C:\Users\josem\source\repos\App26\App26\App26\bin\Debug\netstandard2.0\App26.pdb
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\App26.dll
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\refint\App26.dll
+C:\Users\josem\source\repos\App26\App26\App26\obj\Debug\netstandard2.0\App26.pdb
